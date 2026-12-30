@@ -11,7 +11,7 @@
 <script defer data-site="docs" src="https://repos.casualro.top/shared/site.js"></script>
 ```
 
-`data-site` 支持 `docs`、`effects`、`features`、`downloads`、`npcs`、`clients`、`relations`。脚本统一创建页眉、二维码和页脚，并为反馈链接选择对应仓库和当前公开页面地址。
+`data-site` 支持 `wiki`、`docs`、`effects`、`features`、`downloads`、`npcs`、`clients`、`relations`。脚本统一创建页眉、二维码和页脚，并为反馈链接选择对应仓库和当前公开页面地址。
 
 首页仅使用导航：样式改为 `chrome.css`，脚本设置 `data-site="home" data-mode="navigation"`。商城为独立站，不接入本公共主题。
 

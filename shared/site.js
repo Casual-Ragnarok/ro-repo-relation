@@ -5,6 +5,7 @@
   const navigationOnly=entry.dataset.mode==='navigation';
   const sites={
     home:{url:'https://casualro.top/',repository:'Casual-Ragnarok/casual-ro-website'},
+    wiki:{url:'https://wiki.casualro.top/',repository:'Casual-Ragnarok/casual-ro-wiki'},
     docs:{url:'https://docs.casualro.top/',repository:'Casual-Ragnarok/ro-docs'},
     effects:{url:'https://effect.casualro.top/',repository:'Casual-Ragnarok/ro-effects'},
     features:{url:'https://feature.casualro.top/',repository:'Casual-Ragnarok/casual-ro-feature-showcase'},
@@ -27,6 +28,7 @@
   function initialize() {
     const items = [
       ['home', '首页', 'https://casualro.top/'],
+      ['wiki', '游戏百科', sites.wiki.url],
       ['npcs', 'NPC 索引', 'https://npc.casualro.top/'],
       ['store', '脚本商城', 'https://store.casualro.top/'],
       ['docs', '文档资料', 'https://docs.casualro.top/'],
